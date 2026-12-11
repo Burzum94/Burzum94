@@ -35,7 +35,7 @@ Here are some ideas to get you started:
   align="right" 
 />
 
-<img src="https://raw.githubusercontent.com/ashu-guo/ashu-guo/main/assets/wave.gif" width="50px" height="50px"></img> About me
+About me
 
 <p align="left">
   Electronic Engineer with 4+ years of professional experience in the Colombian Aerospace Force, focused on software analysis, requirements engineering, and process improvement. Experienced in Python, JavaScript and SQL, with a passion for building practical software solutions that bridge business needs and technology. Always learning and exploring new ways to solve problems through code.
@@ -93,7 +93,7 @@ Here are some ideas to get you started:
     alt="Spanish" 
   />
   <img 
-    src="https://img.shields.io/badge/English-Advance-blue?style=for-the-badge" 
+    src="https://img.shields.io/badge/English-Advanced-blue?style=for-the-badge" 
     alt="English" 
   />
 </p>
